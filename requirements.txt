@@ -1,0 +1,2 @@
+# No external dependencies needed beyond standard Python libraries
+# tkinter is included with standard Python installation
